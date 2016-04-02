@@ -6,7 +6,7 @@ Install and configure a new Drupal website with core page and blog features and 
 - UX/UI for front-end
 - Content type: static page
 - Content type: blog post
-- Basic theme using Bootstrap or Omega
+- Basic theme using Bootstrap (with Bootswatch Readable theme)
 
 # Import
 
